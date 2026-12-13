@@ -1,0 +1,37 @@
+{
+	"name": "stackpass",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"db:generate": "drizzle-kit generate",
+		"db:push": "drizzle-kit push",
+		"db:studio": "drizzle-kit studio"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-node": "^5.2.12",
+		"@sveltejs/kit": "^2.20.0",
+		"@sveltejs/vite-plugin-svelte": "^5.0.3",
+		"@tailwindcss/vite": "^4.1.0",
+		"@types/node": "^22.14.0",
+		"@types/pg": "^8.11.11",
+		"drizzle-kit": "^0.30.6",
+		"mdsvex": "^0.12.3",
+		"svelte": "^5.25.0",
+		"svelte-check": "^4.1.6",
+		"tailwindcss": "^4.1.0",
+		"typescript": "^5.8.2",
+		"vite": "^6.2.5"
+	},
+	"dependencies": {
+		"better-auth": "^1.2.5",
+		"drizzle-orm": "^0.41.0",
+		"pg": "^8.14.1",
+		"phosphor-svelte": "^3.1.0",
+		"zod": "^4.0.0"
+	}
+}
